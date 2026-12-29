@@ -16,7 +16,7 @@ La idea es compartir mi forma de trabajar y que, de paso, le sirvan a alguien de
 | **Grooti** | Propia (creada por mí) | Mi primera máquina vulnerable propia — explotación de web y base de datos | [📄 Writeup](./Máquina%20grooti/Máquina%20grooti.md) |
 | **Ofuspingu** | HackerLabs | Fuzzing web, desofuscación de JavaScript y explotación | [📄 Writeup](./Máquina%20ofuspingu%20hackerslabs/Máquina%20ofuspingu.md) |
 | **Usersearch** | DockerLabs | Enumeración de servicios, explotación web y escalada de privilegios | [📄 Writeup](./Máquina%20usersearch%20dockerlabs/Máquina%20usersearch%20dockerlabs.md) |
-| **Spiderport** | DockerLabs | Enumeración web, explotación y escalada de privilegios | [📄 Writeup](./Spiderport%20Dockerlabs/SPIDERPORT.md) |
+| **SpiderRoot** | DockerLabs (creada por mí) | Enumeración web, explotación y escalada de privilegios | [📄 Writeup](./Spiderport%20Dockerlabs/SPIDERPORT.md) |
 
 ## 🎯 Tipos de contenido
 
