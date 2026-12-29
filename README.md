@@ -9,6 +9,7 @@ La idea es compartir mi forma de trabajar y que, de paso, le sirvan a alguien de
 | Máquina | Plataforma | Enfoque | Writeup |
 |---|---|---|---|
 | **Analyst** | DockerLabs (Blue Team) | Análisis forense de tráfico de red con Wireshark — investigación de un incidente de intrusión (webshell + bypass de extensión + escalada de privilegios) a partir de una captura `.pcap` | [📄 Writeup](./Máquina%20analyst/README.md) |
+| **Sticky Situation** | Blue Team Labs Online (Blue Team) | Análisis forense de disco en Windows con Autopsy — investigación del robo de un documento confidencial mediante un dispositivo USB (T1052.001) | [📄 Writeup](./Máquina%20sticky%20situation%20btlo/README.md) |
 | **Sedition** | HackerLabs | Enumeración SMB, explotación y escalada de privilegios | [📄 Writeup](./Maquina%20sedition%20hackerlabs/Máquina%20Sedition%20Hackerlabs.md) |
 | **Canto** | HackMyVM | Enumeración de servicios, explotación web y escalada de privilegios | [📄 Writeup](./Máquina%20canto%20hackmyvm/Máquina%20Canto.md) |
 | **Darkweb** | DockerLabs | Explotación de servicios web y escalada de privilegios hasta root | [📄 Writeup](./Máquina%20darkweb/Darkweb.md) |
